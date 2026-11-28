@@ -18766,7 +18766,7 @@ hash = "3ba369c16df7827ca81e985fca18714d1bedd83c92d20712012fac8666a53702"
 
 [[files]]
 file = "kubejs/config/factions.json"
-hash = "a002d94563913cbc9004b0a0e42562b693f0f6200f999e996756a19320ced8eb"
+hash = "bf9b06bfbbe881b02e22e4ae31441abfea6c9442b38f2a785929d31f008e0573"
 
 [[files]]
 file = "kubejs/config/web_server.json"
@@ -20650,6 +20650,11 @@ file = "mods/cataclysm_spellbooks-1.1.14-1.21.jar"
 hash = "a5a0dcad537954f488c862b3409831e0d12b4dfdc50bbfade298cb3d05dff2cf"
 
 [[files]]
+file = "mods/cbcatfix.pw.toml"
+hash = "191607fb2855e9be48f98fd61dd6213aabbe4b05184a15509a311f392a5c8264"
+metafile = true
+
+[[files]]
 file = "mods/cc-tweaked-remastered.pw.toml"
 hash = "0b160d9dcda83ac067c4bceee0faf659e7c5935135b17a20c51024dac1678d30"
 metafile = true
@@ -20837,6 +20842,11 @@ hash = "f7066538c0086fca271ddf7d26b223d932a205e80fec08e6c14c9b4c245ed7b5"
 metafile = true
 
 [[files]]
+file = "mods/create-big-cannons-going-ballistic.pw.toml"
+hash = "96adc3b32e47f24ccc67db5718464c2fe88307139883dbd500cb3526a0bfc81e"
+metafile = true
+
+[[files]]
 file = "mods/create-big-cannons.pw.toml"
 hash = "a0e9ff95570cd9af3374ca8b44aa095447baf94e565f46ae99819d52a9b48dc1"
 metafile = true
@@ -20888,7 +20898,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-radars.pw.toml"
-hash = "c24712eb82bb29d7ed210d7bc175baeb3b022c3b365b2dd0275c25f690e98f52"
+hash = "4abbae1354bc8e14a1235d3bdace8dad59fab9a760c45ca03a6f12f40e1f84a9"
 metafile = true
 
 [[files]]
