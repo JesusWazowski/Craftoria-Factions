@@ -20243,7 +20243,7 @@ metafile = true
 
 [[files]]
 file = "mods/advanced-peripherals.pw.toml"
-hash = "9554839248a8a90229737e18cb2410aeb27d7b195c1e0758d1bb9dd042d1760c"
+hash = "8ad9e191313985caddeb6716f795ada61cb0a509ba92a5d23c3ce80256bb05a5"
 metafile = true
 
 [[files]]
@@ -20700,6 +20700,11 @@ hash = "e2caa89a5028fea5cb1f002e844b0e91759cbc9969cf0cce1877f329a54e8139"
 metafile = true
 
 [[files]]
+file = "mods/chipped-express.pw.toml"
+hash = "7d9aaa6e4fe4e86d274fc03bf98921cd901f863aa1750db2cf5baf7334b9ed9b"
+metafile = true
+
+[[files]]
 file = "mods/chipped.pw.toml"
 hash = "3024466ae43de66612dc5ec4cfe5b3a273f71cee29fc6940308798a817d561b6"
 metafile = true
@@ -20810,8 +20815,8 @@ hash = "9942062b933fc042f551ff9539c81ca37ef8e97eec7d35f7800805a9d285b956"
 metafile = true
 
 [[files]]
-file = "mods/craftoria-chatbox-compat-1.0.0.jar"
-hash = "57dc534a86f32af337a5e0687a988c8c716ed182e9d305cc019bbe9305d15f1d"
+file = "mods/craftoria-chatbox-compat-1.0.1.jar"
+hash = "26bc0d054ae9d76652fa875443766afcea6493c36a0f1e7d1d276198609628c9"
 
 [[files]]
 file = "mods/craftoria-core.pw.toml"

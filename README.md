@@ -829,7 +829,19 @@ restore the API download entry alongside the bundled jar.
 
 ## Console chat compatibility
 
-`craftoria-chatbox-compat-1.0.0.jar` guards Advanced Peripherals 0.8.1a's
+Advanced Peripherals is pinned to 1.21.1-0.8.2a for NeoForge. It requires
+CC: Tweaked 1.119.0 or newer; the pack retains 1.120.2. Update clients through
+Packwiz when the server updates. Upstream's smart-glasses overlay API now uses
+the `gui` field to distinguish GUI and world rendering; player-authored overlay
+programs may need adapting. See the
+[upstream release notes](https://github.com/IntelligenceModding/AdvancedPeripherals/releases/tag/1.21.1-0.8.2a).
+
+Chipped Express 1.3.2 adds stonecutter recipes for Chipped blocks, allowing
+automation with machines that support stonecutting. Its resource-only universal
+1.21.x jar is included on both sides so singleplayer receives the recipes too.
+Chipped remains at 4.0.2. Restart after updating to load the new recipes.
+
+`craftoria-chatbox-compat-1.0.1.jar` guards Advanced Peripherals 0.8.2a's
 console `/say` observer when the command has no world context. This prevents
 its `getLevel().dimension()` exception without canceling the command. Chatbox
 messages with a valid world retain their normal public/private handling.

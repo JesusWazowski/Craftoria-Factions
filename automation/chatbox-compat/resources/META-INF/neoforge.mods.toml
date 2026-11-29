@@ -3,13 +3,13 @@ loaderVersion="[1,)"
 license="MIT"
 [[mods]]
 modId="craftoria_chatbox_compat"
-version="1.0.0"
+version="1.0.1"
 displayName="Craftoria Chatbox Compatibility"
 description="Skips chatbox observation of console say commands with no world context."
 [[dependencies.craftoria_chatbox_compat]]
 modId="advancedperipherals"
 type="required"
-versionRange="[1.21.1-0.8.1a]"
+versionRange="[1.21.1-0.8.2a]"
 ordering="AFTER"
 side="BOTH"
 [[dependencies.craftoria_chatbox_compat]]

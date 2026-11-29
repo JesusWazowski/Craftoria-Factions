@@ -20,4 +20,4 @@ subprocess.run([str(a.java_bin / "javac.exe"), "--release", "21", "-cp", classpa
                 "-d", str(build), str(root / "ChatboxTransformCheck.java")], check=True)
 subprocess.run([str(a.java_bin / "java.exe"), "-cp", str(build) + os.pathsep + classpath,
                 "ChatboxTransformCheck", str(root / "resources/coremods/chatbox.js"),
-                str(a.instance / "mods/AdvancedPeripherals-1.21.1-0.8.1a.jar")], check=True)
+                str(a.instance / "mods/AdvancedPeripherals-1.21.1-0.8.2a.jar")], check=True)

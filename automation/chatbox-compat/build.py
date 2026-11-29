@@ -3,7 +3,7 @@ from pathlib import Path
 import zipfile
 
 root = Path(__file__).resolve().parent
-output = root.parents[1] / "mods/craftoria-chatbox-compat-1.0.0.jar"
+output = root.parents[1] / "mods/craftoria-chatbox-compat-1.0.1.jar"
 with zipfile.ZipFile(output, "w", compression=zipfile.ZIP_DEFLATED) as jar:
     for file in sorted((root / "resources").rglob("*")):
         if file.is_file():

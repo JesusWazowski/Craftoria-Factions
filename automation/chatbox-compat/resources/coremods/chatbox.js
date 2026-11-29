@@ -1,4 +1,4 @@
-// Advanced Peripherals 0.8.1a: console /say may have no world context.
+// Advanced Peripherals 0.8.2a: console /say may have no world context.
 function initializeCoreMod() {
   var O = Java.type('org.objectweb.asm.Opcodes');
   var InsnList = Java.type('org.objectweb.asm.tree.InsnList');
@@ -17,7 +17,7 @@ function initializeCoreMod() {
       var levels = code.filter(function(i) { return i.getOpcode() === O.INVOKEVIRTUAL
         && i.owner === 'net/minecraft/commands/CommandSourceStack' && i.name === 'getLevel'; });
       if (matches.length !== 1 || levels.length !== 1 || code.length !== 83) {
-        throw new Error('Unexpected Advanced Peripherals 0.8.1a onCommand bytecode');
+        throw new Error('Unexpected Advanced Peripherals 0.8.2a onCommand bytecode');
       }
       var ready = new LabelNode();
       var guard = new InsnList();
