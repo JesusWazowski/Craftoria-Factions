@@ -85,6 +85,14 @@
     "occultism:crafting/silver_block",
     "occultism:crafting/silver_ingot_from_block"
   ],
+  "sharedBronzeNuggetRecipes": [
+    "createbigcannons:bronze_ingot_from_nuggets",
+    "createbigcannons:bronze_scrap",
+    "mekanism:nuggets/bronze",
+    "mekanism:processing/bronze/ingot/from_nuggets",
+    "modern_industrialization:materials/bronze/craft/ingot_from_nugget",
+    "modern_industrialization:materials/bronze/craft/nugget_from_ingot"
+  ],
   "sharedDustRecipes": [
     "modern_industrialization:materials/bronze_dust",
     "modern_industrialization:materials/bronze_tiny_dust",

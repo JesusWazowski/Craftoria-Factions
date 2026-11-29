@@ -103,8 +103,8 @@ test('public recipes match the approved conversion, dust, and storage block exce
   assert.equal(audit.sharedDustRecipes.length, 6);
   assert.equal(audit.sharedStorageBlockRecipes.length, 78);
   const expected = new Set(audit.previousRecipeIds.concat(audit.singleItemConversions, audit.stateResetAndDisassembly,
-    audit.sharedDustRecipes, audit.sharedStorageBlockRecipes, audit.vanillaOverlapRecipes));
-  assert.equal(expected.size, 455);
+    audit.sharedDustRecipes, audit.sharedStorageBlockRecipes, audit.vanillaOverlapRecipes, audit.sharedBronzeNuggetRecipes));
+  assert.equal(expected.size, 461);
   assert.deepEqual([...overrides.recipeIds].sort(), [...expected].sort());
   for (const id of ['modern_industrialization:materials/steel/craft/block_from_ingot',
     'modern_industrialization:materials/steel/craft/ingot_from_block',

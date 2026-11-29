@@ -18762,7 +18762,7 @@ hash = "105a8152301a03f1d6708b2dc10e2add167f471a11ac446abce60542c7327251"
 
 [[files]]
 file = "kubejs/config/faction_recipe_overrides.json"
-hash = "3ba369c16df7827ca81e985fca18714d1bedd83c92d20712012fac8666a53702"
+hash = "9fe3661def7739cea2ceec47d92345098ae45e0cf4a369c674d9337393d36a3c"
 
 [[files]]
 file = "kubejs/config/factions.json"
