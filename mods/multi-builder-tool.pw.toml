@@ -1,13 +1,12 @@
 name = "Multi Builder Tool"
-filename = "MultiBuilderTool-1.21.1-1.1.29.jar"
+filename = "MultiBuilderTool-1.21.1-1.1.30.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "ee57526aae1654197cedb59cc95c813212df6d1b"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/JIZTaYgu/versions/7vHJEABV/MultiBuilderTool-1.21.1-1.1.30.jar"
+hash-format = "sha512"
+hash = "17edb82c9c2730949d18e0ec530d2f0f69b5503495559aba517cdfa0832432d8460d815bb781e903107c9114945fb329b1648d407117decfa8d2e2b828408b34"
 
-[update]
-[update.curseforge]
-file-id = 8797925
-project-id = 827020
+[update.modrinth]
+mod-id = "JIZTaYgu"
+version = "7vHJEABV"
