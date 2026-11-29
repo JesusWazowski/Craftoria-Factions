@@ -20810,6 +20810,10 @@ hash = "9942062b933fc042f551ff9539c81ca37ef8e97eec7d35f7800805a9d285b956"
 metafile = true
 
 [[files]]
+file = "mods/craftoria-chatbox-compat-1.0.0.jar"
+hash = "57dc534a86f32af337a5e0687a988c8c716ed182e9d305cc019bbe9305d15f1d"
+
+[[files]]
 file = "mods/craftoria-core.pw.toml"
 hash = "ce99acf7b15a1927e38364aa02bb4ed0ad7583ab12f3351cb3161fdd2e160b49"
 metafile = true

@@ -827,6 +827,38 @@ inclusion rules and this version reference, then run `packwiz refresh`. Do not
 restore the API download entry alongside the bundled jar.
 
 
+## Console chat compatibility
+
+`craftoria-chatbox-compat-1.0.0.jar` guards Advanced Peripherals 0.8.1a's
+console `/say` observer when the command has no world context. This prevents
+its `getLevel().dimension()` exception without canceling the command. Chatbox
+messages with a valid world retain their normal public/private handling.
+The addon pins that AP version and rejects an unexpected handler layout.
+Build with `python automation/chatbox-compat/build.py`; its offline verifier
+executes the installed native handler against null-world and normal contexts.
+
+## Offline dropped-pumpkin recovery
+
+`automation/clear-dropped-pumpkins.py` requires Python 3.10+ on the host and a
+stopped server. Disable automatic starts first. Run it against the server's
+`world` directory without flags to review the dry-run report, then repeat with
+`--apply` to remove only standalone dropped `minecraft:pumpkin` item entities
+from Overworld `entities/r.*.*.mca` files. Counts represent entity stacks, not
+individual pumpkins. It leaves terrain, inventories, other drops, other
+dimensions, and passenger trees intact. It acquires the world's native session
+lock and refuses malformed or unsupported region data.
+
+Before changing any region, it backs up all affected regions and writes a
+manifest in `pumpkin-cleanup-backup-<timestamp>` beside the world. Keep that
+directory until verification. To undo immediately, stop the server and copy
+the backed-up `.mca` files into `world/entities`; doing this after further play
+would revert other entity progress in those regions too. Test with
+`python -m unittest discover -s automation/tests -p test_pumpkin_cleanup.py`.
+
+Restart through Crafty after cleanup and repair the farm immediately. Prevent
+overflow with adequate collection/storage, an overflow sink, or an automatic
+farm shutoff when storage is full. Offline cleanup does not stop new drops.
+
 ## Deferred upstream content
 
 The unfinished Hephaestus addition from upstream commit `bd346b7ad` is reverted:

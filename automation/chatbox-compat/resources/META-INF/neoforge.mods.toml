@@ -1,0 +1,20 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="MIT"
+[[mods]]
+modId="craftoria_chatbox_compat"
+version="1.0.0"
+displayName="Craftoria Chatbox Compatibility"
+description="Skips chatbox observation of console say commands with no world context."
+[[dependencies.craftoria_chatbox_compat]]
+modId="advancedperipherals"
+type="required"
+versionRange="[1.21.1-0.8.1a]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.craftoria_chatbox_compat]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
